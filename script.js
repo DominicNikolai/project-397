@@ -1,13 +1,10 @@
 window.addEventListener("load",function() {
-
   let canv, ctx;   // canvas and context : global variables (I know :( )
   let maxx, maxy;  // canvas sizes (in pixels)
-
   let radiusH;    // hexagons radius (and side length)
   let grid;      // array of hexagons
   let nbxH, nbyH;  // grid size (in elements, not pixels) for hexagons
   let orgxH, orgyH; // for hexagons
-
   let fieldColor,  field3, field4;
   let scaleFieldColor, scaleField3, scaleField4;
 
