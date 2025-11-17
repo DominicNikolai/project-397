@@ -1,9 +1,3 @@
-"use strict";
-
-/* Inspired by Johann Karlsson's "Hex connectors" on codepen : https://codepen.io/DonKarlssonSan/pen/vYEPoWE
- and AndyMan's "Mad tiler" https://codepen.io/Manoylov/pen/YawxNv
-*/
-
 window.addEventListener("load",function() {
 
   let canv, ctx;   // canvas and context : global variables (I know :( )
