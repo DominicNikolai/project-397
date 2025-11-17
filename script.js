@@ -7,7 +7,7 @@ window.addEventListener("load",function() {
   let orgxH, orgyH;
   let fieldColor,  field3, field4;
   let scaleFieldColor, scaleField3, scaleField4;
-  let globHue;         // undefined for random colors, numeric value for monochrome (including -1 for shades of grey)
+  let globHue;         
   let baseHue;
   let bgHue;
   let chosenPattern;
